@@ -1,0 +1,75 @@
+composer.json
+  s_13528991700ed1::t_2cecc40a0f10d4 17
+src/Interfaces/Repositories/ValueMapRepository.php
+  s_13528991700ed1::t_2cecc40a0f10d4 8
+src/Repositories/ValueMapRepository.php
+  s_13528991700ed1::t_2cecc40a0f10d4 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.71",
+  "base_commit_sha": "ae18a86c068a42edcc79796496d30ace18e5a98a",
+  "prompts": {},
+  "sessions": {
+    "s_13528991700ed1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25530-447c-7883-a063-f811bc2adc11",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "SergioMadness <madness.sergio@gmail.com>",
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "input_tokens": 60016,
+          "output_tokens": 9246,
+          "cache_read_tokens": 2523264,
+          "cache_write_5m_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "assistant_messages": 20,
+          "turns": 6,
+          "ai_wall_ms": 285100,
+          "first_ts": "2026-12-08T12:00:03.061Z",
+          "last_ts": "2026-12-08T12:05:11.802Z",
+          "session_total_output_tokens": 9246
+        }
+      ],
+      "tools": [
+        {
+          "tool": "exec",
+          "model": "gpt-6.2-astra",
+          "calls": 21,
+          "result_chars": 348906,
+          "result_input_tokens": 58871,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 7638
+        },
+        {
+          "tool": "send_message",
+          "model": "gpt-6.2-astra",
+          "calls": 5,
+          "result_chars": 0,
+          "result_input_tokens": 861,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 1388
+        },
+        {
+          "tool": "spawn_agent",
+          "model": "gpt-6.2-astra",
+          "calls": 2,
+          "result_chars": 29,
+          "result_input_tokens": 5,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 104
+        }
+      ],
+      "context_at_start_tokens": 95843,
+      "accepted_lines": 3,
+      "overridden_lines": 0
+    }
+  },
+  "install_id": "84cb1916-2123-4a4a-bdae-204439676f0a"
+}
